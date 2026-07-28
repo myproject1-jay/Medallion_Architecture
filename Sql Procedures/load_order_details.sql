@@ -22,7 +22,7 @@ BEGIN
             status VARCHAR(15), 
             partial_refund VARCHAR(15),
             last_load_date DATETIME
-     );
+            );
           INSERT INTO silver.final_order_details
      (
             order_id, 
